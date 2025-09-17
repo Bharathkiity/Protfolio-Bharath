@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+  <title>Harini TechSpark</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- WOW.js Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <!-- AOS Init -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <!-- Initialize WOW -->
+  <script>
+    new WOW().init();
+  </script>
+
+
+  <!-- AOS Library for Scroll Animations -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      once: false, // Let it animate again if swiped back
+      offset: 100,
+      easing: 'ease-in-out',
+    });
+  </script>
+
+
+  <!-- Header with Responsive Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3 fixed-top shadow-sm bg-gradient-tech">
+      <div class="container-fluid">
+        <!-- Logo and Home link -->
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+          <img src="./assets/HT logo no_bg.png" alt="Logo" style="height: 60px; width: auto;" class="me-2">
+          <h1 class="mb-0 text-warning">Spark</h1>
+        </a>
+
+        <!-- Toggle button for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#careers" class="nav-link">Careers</a></li>
+            <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <!-- Premium Hero Section -->
+    <section id="home" class="hero-section-custom text-white position-relative">
+      <div class="p-5">
+        <div class="row align-items-center py-5">
+          <div class="col-lg-6">
+            <h1 class="display-3 fw-bold mb-4 animate-hero-title">
+              Build the Future with <span class="brand-highlight">Harini TechSpark</span>
+            </h1>
+            <p class="lead mb-4 animate-hero-subtitle">
+              Creating impactful solutions for digital success.<br>We specialize in web, mobile, and cloud platforms.
+            </p>
+            <div class="d-flex gap-3 animate-hero-buttons">
+              <a href="#services" class="btn btn-glow btn-lg">🚀 Explore Services</a>
+              <a href="#contact" class="btn btn-outline-light btn-lg">📞 Contact Us</a>
+            </div>
+          </div>
+          <div class="col-lg-6 d-none d-lg-block animate-hero-image">
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&auto=format&fit=crop&q=80"
+              alt="Digital Services" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+
+      <!-- Elegant SVG Shape Divider -->
+      <div class="hero-shape position-absolute bottom-0 w-100">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+          <path fill="#ffffff" fill-opacity="1"
+            d="M0,96L80,112C160,128,320,160,480,181.3C640,203,800,213,960,197.3C1120,181,1280,139,1360,117.3L1440,96L1440,320L0,320Z">
+          </path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+
+    <section id="services" class="py-1 bg-light">
+      <div class="p-5">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary animate-on-scroll" data-animate="fade-in-down" data-delay="0">Our Services
+          </h2>
+          <p class="lead text-muted animate-on-scroll" data-animate="fade-in-up" data-delay="200">
+            Empowering your digital journey with powerful, customized solutions.
+          </p>
+        </div>
+
+        <div class="row gy-5">
+          <!-- Service Card 1 -->
+          <div class="col-md-6 col-lg-4 animate-on-scroll" data-animate="zoom-in" data-delay="0">
+            <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden">
+              <img
+                src="https://img.freepik.com/free-photo/cheerful-it-expert-using-programming-languages-pc-it-startup-office_482257-125895.jpg"
+                class="card-img-top" alt="Web Development">
+              <div class="card-body p-4">
+                <h5 class="card-title text-primary">Web Development</h5>
+                <p class="card-text text-muted">Full-stack development using Angular, React, and Django to deliver
+                  scalable and responsive web platforms.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="col-md-6 col-lg-4 animate-on-scroll" data-animate="zoom-in" data-delay="200">
+            <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=800"
+                class="card-img-top" alt="Mobile App Development">
+              <div class="card-body p-4">
+                <h5 class="card-title text-primary">Mobile App Development</h5>
+                <p class="card-text text-muted">Creating intuitive native and cross-platform apps for Android and iOS
+                  using Flutter and React Native.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="col-md-6 col-lg-4 animate-on-scroll" data-animate="zoom-in" data-delay="400">
+            <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden">
+              <img
+                src="https://img.freepik.com/free-photo/male-freelance-designer-works-remotely-3d-prototypes-using-green-screen_482257-124378.jpg"
+                class="card-img-top" alt="UI/UX Design">
+              <div class="card-body p-4">
+                <h5 class="card-title text-primary">UI/UX Design</h5>
+                <p class="card-text text-muted">Crafting human-centric, pixel-perfect designs that make your product
+                  beautiful and intuitive.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="col-md-6 col-lg-6 animate-on-scroll" data-animate="zoom-in" data-delay="600">
+            <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden">
+              <img src="https://img.freepik.com/free-photo/woman-debugging-optimizing-code-using-ai_482257-112287.jpg"
+                class="card-img-top" alt="QA & Testing">
+              <div class="card-body p-4">
+                <h5 class="card-title text-primary">QA & Testing</h5>
+                <p class="card-text text-muted">Ensuring bug-free products with automated and manual testing processes
+                  that guarantee reliability and performance.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="col-md-6 col-lg-6 animate-on-scroll" data-animate="zoom-in" data-delay="800">
+            <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden">
+              <img
+                src="https://img.freepik.com/premium-photo/young-it-engeneer-business-man-with-thin-modern-aluminium-laptop-network-server-room_488220-34503.jpg"
+                class="card-img-top" alt="Cloud Deployment">
+              <div class="card-body p-4">
+                <h5 class="card-title text-primary">Cloud Deployment</h5>
+                <p class="card-text text-muted">Securely deploy and scale your applications on AWS, Azure, or Google
+                  Cloud with expert DevOps strategies.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="about" class="bg-light">
+
+      <div class="p-5">
+        <!-- Section Header -->
+        <div class="text-center mb-5 from-top-about">
+          <h2 class="fw-bold display-5 text-dark">About
+            <span class="animated-gradient-text">Harini TechSpark</span>
+          </h2>
+          <p class="lead text-muted">Driving digital innovation through technology and purpose.</p>
+        </div>
+
+        <div class="row align-items-center">
+          <!-- Founder Image Card -->
+          <div class="col-md-5 mb-4 mb-md-0 from-left-about">
+            <div class="card premium-card text-center">
+              <img src="./assets/Adi_Sir.jpg" alt="Founder" class="card-img-top rounded-top img-fluid">
+              <div class="card-body">
+                <h5 class="card-title mb-1 fw-bold text-dark">Mr. Adiseshu Dasari</h5>
+                <p class="text-muted small mb-0">Founder & Full-Stack Developer</p>
+                <p class="text-muted small">MCA – Osmania University</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company and Founder Info -->
+          <div class="col-md-7 from-right-about">
+            <div class="p-4 premium-content rounded-4 shadow-sm bg-white">
+              <h3 class="fw-bold text-dark mb-3">Our Journey</h3>
+              <p class="text-muted mb-3">
+                Harini TechSpark was established with a clear mission — to bridge the gap between traditional businesses
+                and modern digital infrastructure. What started as a vision shared by experienced professionals has
+                become a reliable source of software solutions for enterprises and startups alike.
+              </p>
+
+              <h4 class="fw-semibold text-dark mt-4">Vision & Mission</h4>
+              <p class="text-muted mb-3">
+                We are committed to delivering secure, scalable, and future-ready technologies that simplify operations
+                and accelerate growth. Our core values are innovation, integrity, and a user-focused approach to product
+                development.
+              </p>
+
+              <h4 class="fw-semibold text-dark mt-4">Inception</h4>
+              <p class="text-muted mb-3">
+                Harini TechSpark officially launched on <strong>January 1st, 2025</strong> in Hyderabad. Starting with a
+                compact team and a shared ambition, we have grown by staying focused on quality, trust, and
+                collaboration.
+              </p>
+
+              <h4 class="fw-semibold text-dark mt-4">Leadership</h4>
+              <p class="text-muted mb-0">
+                <strong>Amarender Reddy Voladri</strong>, a qualified full-stack developer and MCA graduate, brings
+                technical expertise and a passion for problem-solving. His leadership ensures that the company remains
+                rooted in practical innovation and long-term client value.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- Careers Section -->
+    <section id="careers" class="bg-linen py-1 bg-light">
+      <div class="p-5">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-primary display-5">Join Our Team</h2>
+          <p class="lead text-muted">
+            We don’t just offer jobs, we offer careers. Shape the future with innovation, collaboration, and purpose.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Frontend Developer -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 transition hover-shadow-lg">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1726754457459-d2dfa2e3a434?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGZyb250JTIwZW5kJTIwZGV2ZWxvcGVyfGVufDB8fDB8fHww"
+                class="card-img-top rounded-top" alt="Frontend Developer">
+              <div class="card-body">
+                <h5 class="card-title d-flex align-items-center">
+                  <i class="bi bi-code-slash me-2 text-primary fs-4"></i>Frontend Developer
+                </h5>
+                <p class="card-text">Craft pixel-perfect interfaces using
+                  <span class="badge bg-primary-subtle text-primary border">React</span> and
+                  <span class="badge bg-primary-subtle text-primary border">Angular</span>.
+                  Blend creativity with code for a seamless user experience.
+                </p>
+              </div>
+              <div class="card-footer bg-white border-0">
+                <small class="text-muted"><i class="bi bi-geo-alt-fill me-1 text-danger"></i> Remote / Hyderabad</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Developer -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 transition hover-shadow-lg">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1678565869434-c81195861939?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YmFja2VuZCUyMGRldmVsb3BlcnxlbnwwfHwwfHx8MA%3D%3D"
+                class="card-img-top rounded-top" alt="Backend Developer">
+              <div class="card-body">
+                <h5 class="card-title d-flex align-items-center">
+                  <i class="bi bi-hdd-network me-2 text-success fs-4"></i>Backend Developer
+                </h5>
+                <p class="card-text">Build robust and scalable systems using
+                  <span class="badge bg-success-subtle text-success border">Node.js</span>,
+                  <span class="badge bg-success-subtle text-success border">Django</span>, or
+                  <span class="badge bg-success-subtle text-success border">Spring Boot</span>.
+                </p>
+              </div>
+              <div class="card-footer bg-white border-0">
+                <small class="text-muted"><i class="bi bi-geo-alt-fill me-1 text-danger"></i> Remote / Hyderabad</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- UI/UX Designer -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 transition hover-shadow-lg">
+              <img
+                src="https://img.freepik.com/premium-vector/gradient-uiux-background_1323905-25.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top rounded-top" alt="UI/UX Designer">
+              <div class="card-body">
+                <h5 class="card-title d-flex align-items-center">
+                  <i class="bi bi-brush me-2 text-warning fs-4"></i>UI/UX Designer
+                </h5>
+                <p class="card-text">Turn vision into intuitive designs. Elevate user journeys with empathy, design
+                  systems,
+                  and <span class="badge bg-warning-subtle text-warning border">Figma</span>,
+                  <span class="badge bg-warning-subtle text-warning border">Adobe XD</span>.
+                </p>
+              </div>
+              <div class="card-footer bg-white border-0">
+                <small class="text-muted"><i class="bi bi-geo-alt-fill me-1 text-danger"></i> Remote / Hyderabad</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resume Submission -->
+        <div class="text-center mt-5">
+          <p class="fs-5">📩 Send your resume to
+            <a class="fw-bold text-decoration-none text-primary" href="mailto:careers@harinitechspark.com">
+              careers@harinitechspark.com
+            </a>
+          </p>
+          <a href="#contact" class="btn btn-primary px-4 py-2 rounded-pill mt-2 shadow-sm">
+            Contact HR Team
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- why harini -->
+     <section id="why-us" class="bg-white py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Why Harini TechSpark?</h2>
+      <p class="lead text-muted">
+        Empowering businesses with cutting-edge solutions, unmatched dedication, and innovative technology.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Expertise -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-primary">
+            <i class="bi bi-lightbulb-fill"></i>
+          </div>
+          <h5 class="fw-semibold">Innovative Solutions</h5>
+          <p class="text-muted">We build smart, scalable software tailored to your unique needs using the latest technologies.</p>
+        </div>
+      </div>
+
+      <!-- Customer Focus -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-success">
+            <i class="bi bi-emoji-smile-fill"></i>
+          </div>
+          <h5 class="fw-semibold">Client-Centric Approach</h5>
+          <p class="text-muted">Your goals are our priority. We collaborate closely to deliver meaningful digital experiences.</p>
+        </div>
+      </div>
+
+      <!-- Reliability -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-warning">
+            <i class="bi bi-shield-lock-fill"></i>
+          </div>
+          <h5 class="fw-semibold">Trusted by Businesses</h5>
+          <p class="text-muted">From startups to enterprises, clients trust us for timely delivery, transparency, and lasting value.</p>
+        </div>
+      </div>
+
+      <!-- Support -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-danger">
+            <i class="bi bi-headset"></i>
+          </div>
+          <h5 class="fw-semibold">Dedicated Support</h5>
+          <p class="text-muted">We’re with you every step of the way—before, during, and after project delivery.</p>
+        </div>
+      </div>
+
+      <!-- Quality -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-info">
+            <i class="bi bi-check-circle-fill"></i>
+          </div>
+          <h5 class="fw-semibold">Quality-First Culture</h5>
+          <p class="text-muted">Our work is clean, tested, and optimized. Quality isn’t a feature—it’s our foundation.</p>
+        </div>
+      </div>
+
+      <!-- Versatility -->
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 shadow-sm h-100 rounded-4 text-center border border-light-subtle">
+          <div class="mb-3 fs-1 text-secondary">
+            <i class="bi bi-gear-fill"></i>
+          </div>
+          <h5 class="fw-semibold">Versatile Expertise</h5>
+          <p class="text-muted">Web, mobile, APIs, automation—you name it. We handle projects across industries and platforms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Portfolio Section -->
+  <!-- Portfolio Section -->
+    <section id="portfolio" class="bg-mint-cream py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Our Work, Our Passion</h2>
+          <p class="lead text-muted">
+            We engineer powerful digital experiences that solve real-world problems. Explore our diverse
+            portfolio spanning healthcare, education, productivity, and commerce.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Employee Onboarding System -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/premium-photo/hr-checklists-employees-corporate-data-management-system-document-management-system-with-employee-privacy-human-using-laptop-with-personal-information-file-storage-recruitment-employees_233554-4037.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="Employee Onboarding System">
+              <div class="card-body">
+                <h5 class="card-title">Employee Onboarding System</h5>
+                <p class="card-text text-muted">A secure, centralized system to manage employee
+                  induction, document submission, training, and progress tracking.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-primary fw-semibold">Built with Java, Spring Boot & MySQL</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- KRYA eCommerce -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/free-photo/showing-cart-trolley-shopping-online-sign-graphic_53876-133967.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="KRYA eCommerce">
+              <div class="card-body">
+                <h5 class="card-title">E- Commerce</h5>
+                <p class="card-text text-muted">End-to-end online store with user management, product
+                  listings, order tracking, and admin dashboards.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-success fw-semibold">Django, Bootstrap, SQLite</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real-Time News Portal -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/premium-photo/woman-reading-news-online-her-tablet-from-living-room_154993-317.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="News Portal">
+              <div class="card-body">
+                <h5 class="card-title">Real-Time News Portal</h5>
+                <p class="card-text text-muted">Angular SPA integrating third-party APIs for news
+                  categorized by region from global to street level.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-info fw-semibold">Angular, TypeScript, REST APIs</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Task Tracker App -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/premium-photo/calendar-app-opened-mobile-phone_746318-652.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="Task Tracker App">
+              <div class="card-body">
+                <h5 class="card-title">Task Tracker App</h5>
+                <p class="card-text text-muted">Cross-platform mobile app for daily productivity,
+                  including offline support and push notifications.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-warning fw-semibold">React Native, Firebase</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Learning Management System -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/premium-photo/business-education-concepttext-lms-learning-management-system-with-jigsaw-puzzle-simple-icon-blue-background_406607-3670.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="LMS Platform">
+              <div class="card-body">
+                <h5 class="card-title">Learning Management System</h5>
+                <p class="card-text text-muted">An online platform for course management, student
+                  progress, quizzes, certifications, and admin control.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-secondary fw-semibold">PHP, Laravel, MySQL</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Healthcare Appointment App -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100 border-0">
+              <img
+                src="https://img.freepik.com/free-photo/stomatolog-nurse-tooth-clinic-checking-patient-appointment-looking-computer-monitor-stomatology-assistant-teeth-doctor-discussing-reception-dental-office_482257-11962.jpg?ga=GA1.1.835404225.1734246254&semt=ais_items_boosted&w=740"
+                class="card-img-top" alt="Healthcare Booking App">
+              <div class="card-body">
+                <h5 class="card-title">Healthcare Appointment Booking</h5>
+                <p class="card-text text-muted">A HIPAA-compliant system for booking, reminders, and
+                  managing doctor-patient interactions online.</p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <small class="text-danger fw-semibold">Node.js, MongoDB, React</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- contact section -->
+    <section id="contact" class="bg-white py-1 border-top section-wrapper m-auto">
+      <div class="p-5">
+        <h2 class="text-center mb-5 display-6 fw-bold text-primary">Get in Touch</h2>
+
+        <div class="row gy-4 align-items-start">
+
+          <!-- Contact Card -->
+          <div class="col-md-5 col-lg-4">
+            <div class="p-4 bg-white border rounded-4 shadow-sm h-100">
+              <h5 class="fw-semibold mb-4 text-dark">Contact Details</h5>
+              <ul class="list-unstyled fs-6 mb-4">
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-phone-alt text-primary me-3 mt-1 fs-5"></i>
+                  <a href="tel:+1234567890" class="text-decoration-none text-dark fw-medium">+1 234 567 890</a>
+                </li>
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-envelope text-primary me-3 mt-1 fs-5"></i>
+                  <a href="mailto:info@harinitechspark.com" class="text-decoration-none text-dark fw-medium">
+                    info@harinitechspark.com
+                  </a>
+                </li>
+                <li class="d-flex align-items-start">
+                  <i class="fas fa-map-marker-alt text-primary me-3 mt-1 fs-5"></i>
+                  <address class="mb-0 fw-medium text-dark">
+                    123 TechSpark Road,<br> Hyderabad, India - 500081
+                  </address>
+                </li>
+              </ul>
+
+              <h5 class="fw-semibold text-dark">Follow Us</h5>
+              <div class="d-flex gap-3 fs-5 mt-2">
+                <a href="#" class="text-muted hover-scale" aria-label="Twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="text-success hover-scale" aria-label="WhatsApp">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="text-primary hover-scale" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="text-danger hover-scale" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="col-md-7 col-lg-8">
+            <div class="rounded-4 overflow-hidden shadow-sm border border-light">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121806.41081308783!2d78.2934837972656!3d17.438146800000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c2248ffaa883109%3A0x7ba549cc4c512f67!2sHarini%20Technologies!5e0!3m2!1sen!2sin!4v1748516105890!5m2!1sen!2sin"
+                  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  title="Company Location">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="foter bg-dark text-white pt-5 section-wrapper">
+    <div class=" text-md-left p-5">
+      <div class="row text-md-left text-center gy-4">
+
+        <!-- Company Info -->
+        <div class="col-md-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+          <h5 class="text-uppercase mb-3 fw-bold text-gradient">Harini TechSpark</h5>
+          <img src="./assets/HT_logo_nav.png" alt="Logo Image" height="150" width="200">
+          <p class="footer-description">Crafting impactful digital solutions that empower businesses and accelerate
+            growth. Let’s build your future together.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 col-lg-3 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+          <h5 class="text-uppercase mb-3 fw-bold text-gradient">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="footer-link">🏠 Home</a></li>
+            <li><a href="#services" class="footer-link">🛠️ Services</a></li>
+            <li><a href="#about" class="footer-link">👨‍💻 About</a></li>
+            <li><a href="#contact" class="footer-link">📬 Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="col-md-4 col-lg-3 text-center text-md-start wow animate__animated animate__fadeInUp"
+          data-wow-delay="0.6s">
+          <h5 class="text-uppercase mb-3 fw-bold text-gradient">Follow Us</h5>
+          <div class="social-icons d-flex justify-content-md-start justify-content-center gap-3">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="gradient-line mt-4 mb-3"></div>
+
+      <!-- Copyright -->
+      <div class="text-center wow animate__animated animate__fadeInUp" data-wow-delay="0.8s">
+        <p class="mb-0">&copy; 2025 <strong>Harini TechSpark</strong>. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Bootstrap JS (optional but needed for toggler) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="./index.js"></script>
+</body>
+
+</html>
